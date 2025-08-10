@@ -1,0 +1,122 @@
+
+*{
+    font-family:'montserrat' ;
+margine: 0;
+background-color:black;
+color: white;
+overflow:hidden;
+}
+.main{
+    display: flex;
+    height: 100vh;
+    padding: 0.5px;
+}
+.sidebar {
+    background-color: red;
+    width: 350px;
+    border-radius: 1rem;
+    margin: 0.2px;
+
+
+}
+.main_content{
+    background-color: blue;
+    flex:1;
+        border-radius: 1rem;
+        overflow: auto;
+}
+
+    .music-player{
+
+        background-color: yellow;
+        position:fixed;
+        bottom: 0;
+        width: 100px;  
+            border-radius: 1rem;width: 100;
+            background-color:black; 
+
+    }
+    a{
+        text-decoration: none;
+        color:white;
+    }
+    .nav{
+        background-color:black;
+        border-radius:1rem;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        height: 100px;
+        padding:0.5rem,0.75rem;
+    }
+    .nav-option{
+        line-height:1.25 rem;
+        opacity:0.7;
+    }
+    .nav-option:hover{
+        opacity:1;
+    }
+      .nav-option i{
+        font-size:1.25rem;
+    }
+    .nav-option a{
+        font-size:1rem;
+        margin-left:1rem;
+    }
+    .library{
+        background-color: black;
+         border-radius:1rem;
+         margin-top: 0.75rem;
+         padding:0.5rem,0.75rem;
+    }
+    .options{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .lib_options{
+        height: 1.5rem;
+        width:1rem ;
+        display: flex;
+    }
+
+    .icons{
+        font-size: 1.25 rem;
+        opacity: 0.75;
+    }
+    .icon i{
+        opacity: 0.7;
+        margin-right: 1 rem;
+    }
+    .box{
+        background-color: black;
+        height: 8rem;
+        border-radius: 1rem   0;
+        margin: 0.5 rem 0 0.5;
+        padding: 1rem, 1.25rem;
+       }
+         .box{
+        background-color: black;
+        height: 8rem;
+        border-radius: 1rem   0;
+        margin: 0.75 rem 0 0.5;
+        padding: 1rem, 1.25rem;
+       }
+           .box-p1{
+        font: size 1em;
+        font-weight: 500;
+    }
+    .box-p2{
+        font: size 0.75em;
+        opacity: 0.75;
+    }
+    .badge{
+        background-color: white;
+        border: none;
+        border-radius:100px;
+        padding:0.25rem 1rem;
+        font-weight:700;
+        margin-top: 0.5rem;
+        height:2rem;
+        width:fit-content;
+    }

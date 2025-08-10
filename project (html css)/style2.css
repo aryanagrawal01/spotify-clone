@@ -1,0 +1,196 @@
+* {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+
+.sidebar {
+    background-color: #121212;
+    width: 350px;
+    border-radius: 1rem;
+    padding: 1rem;
+}
+
+.main-content {
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    margin-left: 1rem;
+    overflow: auto;
+}
+
+.music-player {
+    background-color: #000;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #333;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.nav-option {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.nav-option:hover {
+    opacity: 1;
+}
+
+.library {
+    margin-top: 1rem;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icons i {
+    margin-left: 0.5rem;
+    cursor: pointer;
+}
+
+.lib-box {
+    margin-top: 1rem;
+}
+
+.box {
+    background-color: #242424;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-p1 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.box-p2 {
+    font-size: 0.8rem;
+    opacity: 0.75;
+    margin-top: 0.5rem;
+}
+
+.badge {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+.card{
+    background-color: #232323;
+    width:150px;
+    border-radius:0.5rem;
+    padding: 1 rem;;
+}
+.card-container{
+    display:flex;
+}
+.card-img{
+    width:100%;
+}
+.card-title{
+    font-weight:600;
+}
+.card-info{
+    font-size:0.85rem;
+    opacity:0.8;
+}
+display:wrap;
+
+.footer{
+    height:300px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+.line{
+    width:90%;
+    height:30%;
+    border-top:1px solid white;
+    opacity:0.4;
+}
+.music-player{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.album{
+    width:25%;
+}
+.player{
+    width:50%;
+}
+.control{
+    width:25%;
+}
+.player-controls{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.player-control-icon{
+    height: 2rem;
+    margin-right: 2rem;
+    opacity:0.7;
+}
+.player-control-button hover{
+
+}
+
+.playback-bar{
+    diplay:flex;
+    justify-content: center;
+    align-items: center;
+}
+.progress-bar{
+    width:70%;
+    appearance: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.progress-bar::-webkit-slider-runnable-track{
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.2rem;
+}
+.progress-bar::-webkit-slider-thumb{
+    appearance: none;
+    height: 16px;
+    width:16px;
+    background-color:#1bd760 ;
+    border-radius: ;
+}
